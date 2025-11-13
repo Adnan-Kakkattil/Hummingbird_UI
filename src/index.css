@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif;
+  background-color: #030712;
+}
+
+body {
+  @apply min-h-screen bg-slate-950 text-slate-100 antialiased;
+}
+
+#root {
+  @apply min-h-screen;
+}
+
+.glass-surface {
+  @apply bg-glass border border-glass-border backdrop-blur-xl shadow-glass rounded-3xl;
+}
+
